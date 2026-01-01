@@ -1,0 +1,9 @@
+{
+  "prefix": ".",
+  "token": "token-goes-here",
+  "botOwner": "your-user-id-here",
+  "coOwners": [],
+  "activityMessage": "the server.",
+  "activityType": "WATCHING",
+  "mongoDbURI": "database-uri-here"
+}
